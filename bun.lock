@@ -1,0 +1,20 @@
+{
+  "lockfileVersion": 1,
+  "configVersion": 1,
+  "workspaces": {
+    "": {
+      "dependencies": {
+        "brain.js": "1.4.1",
+      },
+    },
+  },
+  "packages": {
+    "acorn": ["acorn@5.7.4", "", { "bin": { "acorn": "bin/acorn" } }, "sha512-1D++VG7BhrtvQpNbBzovKNc1FLGGEE/oGe7b9xJm/RFHMBeUaUGpluV9RLjZa47YFdPcDAenEYuq9pQPcMdLJg=="],
+
+    "brain.js": ["brain.js@1.4.1", "", { "dependencies": { "gpu.js": "^1.2.0", "thaw.js": "^2.0.0" } }, "sha512-HeU36gd0YhRs+jbz1HdcyOkPcjtgpQpnDhu2vJl3urDTZ2JUBxMstt11dvvUoet4lvL71iGhKKFEg21J3X+BBw=="],
+
+    "gpu.js": ["gpu.js@1.10.4", "", { "dependencies": { "acorn": "^5.1.1" } }, "sha512-qh5O1LXwwkhGOpEicR9SnQB7xduUDY5rKGPWj9yOFLNI90bX+mReooGQjnL3iZ08btBOT0zQGu9wKA+gGy2BhQ=="],
+
+    "thaw.js": ["thaw.js@2.1.4", "", {}, "sha512-si9DSzEzOBUpbE41wE4Q6NXzXDYZfrniYocrduNtNDwLWj1Auueq8UzgePMQa5gfcQtVCG2OmlCTaHldtno3Vw=="],
+  }
+}
